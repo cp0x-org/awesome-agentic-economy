@@ -17,7 +17,7 @@
 - [Announcements and ecosystem context](#announcements-and-ecosystem-context)
 - [A practical protocol map](#a-practical-protocol-map)
 - [Notes](#notes)
-- [License](#license)
+
 
 ## Overview
 
