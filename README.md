@@ -27,7 +27,7 @@ This list is intentionally **stack-oriented**. Similar-sounding protocols often 
 - **Need agents to talk to each other?** → A2A, DIDComm, ANP
 - **Need agents to discover services?** → Bazaar, UCP Discovery, LAD-A2A, DNS-AID, DUADP
 - **Need agentic checkout / merchant interoperability?** → ACP, UCP
-- **Need machine payments / monetization?** → x402, MPP, AP2, A2A x402
+- **Need machine payments / monetization?** → x402, MPP, AP2, A2A x402, APP (OKX)
 - **Need trust / delegation / identity / authorization?** → Verifiable Intent, Visa TAP, DIDs, VCs, OpenID4VP, OpenID Federation, RAR, DPoP
 - **Need onchain agent identity / verification / registries?** → ERC-8004, ERC-8126, ERC-8122
 - **Need onchain agent commerce / adjudication / oracle-like resolution?** → ERC-8183, ERC-8033
@@ -62,6 +62,11 @@ This list is intentionally **stack-oriented**. Similar-sounding protocols often 
 
 - [A2A x402 Extension](https://github.com/google-agentic-commerce/a2a-x402) — Brings crypto payments into A2A-style agent interactions.
   - Best for: paid agent services, pay-per-task agent networks.
+
+- [Agent Payments Protocol (APP)](https://web3.okx.com/onchainos/dev-docs/payments/overview) — Open-source payment standard by OKX Onchain OS for agent negotiations and settlements across HTTP, agent dialogue, or other channels; built on top of x402 and MPP.
+  - Payment types: one-time, batch, pay-as-you-go, and escrow.
+  - OKX Agentic Wallet handles autonomous signing on the buyer side; sellers integrate via SDK or agent dialogue without a payment gateway.
+  - Best for: agent-to-agent payments, escrow-protected task outsourcing, high-frequency micro-transactions, usage-based API billing.
 
 ## Agent communication and tool access
 
@@ -295,7 +300,7 @@ Start with:
   - **MCP** = tool access
   - **A2A / DIDComm / ANP** = agent communication
   - **ACP / UCP** = commerce flows
-  - **x402 / MPP / AP2** = payment and monetization layers
+  - **x402 / MPP / AP2 / APP** = payment and monetization layers
   - **Verifiable Intent / Visa TAP / DID / VC / OpenID / OAuth** = trust, identity, delegation, and authorization
   - **ERC-8004 / ERC-8126 / ERC-8122** = onchain agent identity, verification, and registries
   - **ERC-8183 / ERC-8033** = onchain agent commerce and oracle-style adjudication
