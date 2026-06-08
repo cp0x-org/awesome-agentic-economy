@@ -226,6 +226,9 @@ These are not always full standalone protocols, but they matter in real implemen
 - [TrustDID](https://trustdid.org/) — Agent identity layer built around DIDs, credentials, DIDComm, and reputation.
   - Angle: decentralized identity stack for autonomous agents.
 
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) — On-chain trust scoring for AI agents on Solana. Free MCP tools (`score_agent`, `preflight_check`) return trust scores derived from on-chain activity; `get_trust_receipt` delivers a verifiable signed receipt via x402 USDC micropayment. No accounts, no API keys, no subscriptions. MCP config: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
+  - Angle: Solana-native agent identity verification for x402 payment gating.
+
 - [GoDaddy Agent Name Service (ANS)](https://www.godaddy.com/ans/developers) — Naming, verification, and discovery infrastructure for AI agents.
   - Angle: human-readable agent identity and verification.
 
