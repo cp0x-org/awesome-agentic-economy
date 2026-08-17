@@ -169,6 +169,9 @@ These are Ethereum standards explicitly scoped to AI agents or agentic systems, 
 - [x402 Bazaar](https://docs.x402.org/getting-started/quickstart-for-sellers) — Discovery layer for x402-compatible paid services.
   - Best for: finding paid APIs, tools, and services.
 
+- [Colombia TRM](https://x402.lagaceta.net/trm) — Live x402 paid API for the official Superintendencia Financiera USD/COP TRM ($0.005 USDC on Base).
+  - Best for: Colombian FX lookups without a headless browser.
+
 ### Local and internet-native discovery
 
 - [LAD-A2A](https://lad-a2a.org/) — Local Agent Discovery for A2A-capable agents.
